@@ -169,7 +169,7 @@ header {
   transform: translateY(100%) rotate(180deg);
 }
 
-.hightlight__wrapper {
+.highlight__wrapper {
   display: flex;
   flex-wrap: wrap;
 }
@@ -205,22 +205,57 @@ header {
   text-align: center;
   max-width: 280px;
 }
-      /* 
+/* 
       
      FEATURES
       
       */
 
-      #features {
-        padding: 8vw;
-        background-color: rgba(115, 65, 214, 0.1)
-      }
+#features {
+  padding: 8vw;
+  background-color: rgba(115, 65, 214, 0.1);
+}
 
-      .books {
-        display: flex; 
-      }
+.books {
+  display: flex;
+  flex-wrap: wrap;
+}
 
-      .book {
-        width: 25%;
-        padding: 24px;
-      }
+.book {
+  width: 25%;
+  padding: 24px;
+}
+
+.book__img--wrapper {
+  margin-bottom: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+}
+
+.book__title {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.book__ratings {
+  margin-bottom: 8px;
+  color: #fabf2a;
+}
+
+.book__price--normal {
+  text-decoration: line-through;
+  padding-right: 6px;
+  color: #bfbfbf;
+}
+
+
+/* 
+
+Recent
+
+*/
+
+#recent {
+  padding-top: 8vw;
+}
