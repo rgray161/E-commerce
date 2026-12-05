@@ -105,6 +105,15 @@ li {
   list-style: none;
 }
 
+.btn__menu {
+  background-color: transparent;
+  font-size: 40px;
+  text-align: center;
+  border: none;
+  color: #7342d6;
+  display: none;
+}
+
 .nav__link {
   margin-left: 16px;
   font-size: 20px;
@@ -391,8 +400,22 @@ footer {
 
 .footer__link:hover {
   text-decoration: none;
-  }
+}
 
-.footer__link::hover::after {
+.footer__link:hover::after {
   width: 76%;
 }
+
+/* 
+
+MEDIA QUERIES
+
+*/
+
+
+/* 
+
+RESPONSIVENESS - PHONES
+
+*/
+
