@@ -1,9 +1,9 @@
 function openMenu() {
-  document.body.classList += " Menu--open"
+  document.body.classList += " menu--open"
 }
   
 function closeMenu() {
-  document.body.classList.remove('Menu--open');
+  document.body.classList.remove('menu--open');
 }
   
 

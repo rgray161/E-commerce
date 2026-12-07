@@ -9,6 +9,8 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-y: scroll;
+  /* this prevents the nudge that happens when opening the menu */
 }
 
 body {
@@ -179,6 +181,11 @@ li {
   display: flex;
   visibility: visible;
   opacity: 1;
+}
+
+.menu--open {
+  max-height: 100vh;
+  overflow-y: hidden;
 }
 
 .menu__links {
