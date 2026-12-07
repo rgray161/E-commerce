@@ -12,6 +12,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+    <script src="index.js"></script>
   </head>
 
   <body>
@@ -35,14 +36,14 @@
           </ul>
 
           <!-- BURGER BUTTON -->
-          <button class="btn__menu">
+          <button class="btn__menu" onclick="openMenu()">
             <i class="fas fa-bars"></i>
           </button>
 
           <!-- MENU BACKDROP -->
 
           <div class="menu__backdrop">
-            <button class="btn__menu btn__menu--close">
+            <button class="btn__menu btn__menu--close" onclick="closeMenu()">
               <i class="fas fa-times"></i>
             </button>
             <ul class="menu__links">
